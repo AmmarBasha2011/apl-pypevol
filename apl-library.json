@@ -1,20 +1,20 @@
 {
-  "name": "pypevol",
-  "package": "pypevol",
-  "version": "1.0.0",
-  "title": "مكتبة pypevol للغة APL",
-  "description": "مكتبة pypevol للغة APL. كلمات عربية للغة APL تلف حزمة pypevol.",
-  "entry": "pypevol_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pypevol"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypevol"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypevol"
+ "name": "pypevol",
+ "package": "pypevol",
+ "version": "1.0.0",
+ "title": "مكتبة pypevol للغة APL",
+ "description": "تحليل تطوّر واجهات حزم PyPI بأسماء عربية: الجلب والتقارير.",
+ "entry": "pypevol_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pypevol"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypevol"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypevol"
 }
